@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600&display=swap');
+@import 'aos/dist/aos.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  /* Background Merah Maroon Adat */
+  background-color: #800000; 
+  background-image: url('https://www.transparenttextures.com/patterns/black-felt.png');
+  color: #FFF5E1; /* Teks utama berwarna krem muda */
+  overflow-x: hidden;
+}
+
+/* Scrollbar hilang */
+::-webkit-scrollbar {
+  width: 0px;
+  background: transparent;
+}
